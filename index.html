@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>김서영 | UX/UI Designer Portfolio</title>
+    <title>김서영 | 웹·콘텐츠 디자이너 포트폴리오</title>
     <meta name="description" content="직접 만든 웹 게임, 가족 앱, 쇼핑몰까지. 기획하고 디자인해 실제로 작동하게 만든 작업들입니다.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://kellylyyk-svg.github.io/Portfolio-ver.2/">
-    <meta property="og:title" content="김서영 | UX/UI Designer Portfolio">
+    <meta property="og:title" content="김서영 | 웹·콘텐츠 디자이너 포트폴리오">
     <meta property="og:description" content="직접 만든 웹 게임, 가족 앱, 쇼핑몰까지. 기획하고 디자인해 실제로 작동하게 만든 작업들입니다.">
     <meta property="og:image" content="https://kellylyyk-svg.github.io/Portfolio-ver.2/images/opt/og.jpg">
     <meta property="og:image:width" content="1200">
@@ -54,12 +54,7 @@
                 <div class="nav-item">
                     <a href="#about">About me</a>
                 </div>
-                <div class="nav-item">
-                    <a href="#work-webapp">Web App</a>
-                </div>
-                <div class="nav-item">
-                    <a href="#work-mobile">App</a>
-                </div>
+                <!-- NAV:web -->
                 <div class="nav-item has-dropdown">
                     <a href="#work-website">Web Design</a>
                     <div class="nav-dropdown">
@@ -67,14 +62,24 @@
                         <a href="#more-archives">More Archives</a>
                     </div>
                 </div>
+                <!-- NAV:graphics -->
                 <div class="nav-item has-dropdown">
                     <a href="#work-others">Graphic Design</a>
                     <div class="nav-dropdown">
+                        <a href="#detail-pages">Detail Pages</a>
                         <a href="#popup-poster">Popup &amp; Poster</a>
                         <a href="#promotional-banners">Promotional Banners</a>
-                        <a href="#detail-pages">Detail Pages</a>
                     </div>
                 </div>
+                <!-- NAV:app -->
+                <div class="nav-item">
+                    <a href="#work-mobile">App</a>
+                </div>
+                <!-- NAV:game -->
+                <div class="nav-item">
+                    <a href="#work-webapp">Web App</a>
+                </div>
+                <!-- /NAV -->
             </nav>
         </div>
     </header>
@@ -163,151 +168,8 @@
 
     </div>
 </section>
-        <!-- 1. Web App (Game) Section - Horizontal Scroll -->
-        <section id="work-webapp" class="dynamic-section section-horizontal">
-            <div class="horizontal-container">
-                <div class="horizontal-panel intro-panel" style="display:flex; flex-direction:row; align-items:center; justify-content:space-between; padding: 0 5vw; gap: 4rem; position: relative;">
-                    <!-- 배경 장식 (은은한 빛 번짐) -->
-                    <div style="position:absolute; top:50%; left:20%; width:60vw; height:60vw; background:radial-gradient(circle, rgba(59,130,246,0.1) 0%, transparent 70%); transform:translate(-50%, -50%); z-index:0; pointer-events:none;"></div>
-                    
-                    <div class="intro-text" style="flex: 0 0 45%; z-index:1;">
-                        <h2 class="dynamic-title" style="font-size: clamp(3rem, 5vw, 6rem); line-height:1.2; margin-bottom: 1.5rem; word-break: keep-all;">계절이 머무는 집<br><span style="font-size: clamp(2rem, 3.5vw, 3.5rem); color: var(--accent-color);">Web Visual Novel</span></h2>
-                        <p style="font-size: clamp(1rem, 1.2vw, 1.35rem); color: var(--text-secondary); max-width: 520px; line-height: 1.7; word-break: keep-all;">도시 생활에 지친 주인공이 산골 마을에 정착해 사계절을 보내며, 주민들과의 교류와 다양한 일상을 통해 호감도 및 능력치를 쌓아가고 선택에 따라 다채로운 결말을 맞이하는 생활 관리형 비주얼 노벨 웹 게임입니다.</p>
-                    </div>
-                    <div class="intro-image" style="flex: 0 0 55%; position:relative; z-index:1; display:flex; align-items:center; justify-content: flex-start;">
-                        <img src="./images/opt/webabb__webabb1.webp" alt="Intro Screenshot" style="width: 100%; height: auto; max-height: 70vh; border-radius: 20px; box-shadow: -20px 20px 60px rgba(0,0,0,0.8); object-fit: contain; object-position: left center;">
-                    </div>
-                </div>
-                <div class="horizontal-panel mockup-panel">
-                    <!-- Game UI mockups floating -->
-                    <video src="./images/opt/webabb__full.mp4" poster="./images/opt/webabb__full_poster.webp" preload="none" data-lazy-play loop muted playsinline class="float-img img1" style="object-fit:cover; aspect-ratio:16/9;"></video>
-                    <img src="./images/opt/webabb__webabb2.webp" alt="Game Dashboard UI" class="float-img img2">
-                    <video src="./images/opt/webabb__short.mp4" poster="./images/opt/webabb__short_poster.webp" preload="none" data-lazy-play loop muted playsinline class="float-img img3" style="object-fit:cover; aspect-ratio:16/9;"></video>
-                </div>
-                <div class="horizontal-panel text-panel" style="display:flex; flex-direction:row; align-items:center; gap: 4rem; padding: 0 5vw;">
-                    <div class="text-content" style="flex:1; min-width: 350px;">
-                        <h3 style="font-size: clamp(2rem, 3vw, 3rem); margin-bottom: 1.5rem; color: var(--accent-color); word-break: keep-all;">AI Collaboration & Creative Dev</h3>
-                        <p style="font-size: clamp(0.95rem, 1.15vw, 1.3rem); line-height: 1.7; margin-bottom: 2rem; color: var(--text-secondary); word-break: keep-all;">기획부터 코딩까지 CODEX와 생성형 AI를 창작 파트너로 활용하여 완성했습니다. AI와 함께 아이디어를 구체화하고 배경 일러스트, UI 컴포넌트, 아이콘, 캐릭터 스프라이트 시트 등 전반적인 게임 에셋을 제작 및 정제하여 순수 웹 기술로 구현했습니다.<br><br>또한 브라우저 환경에서도 몰입감 있는 플레이를 경험할 수 있도록 모바일 뷰에 최적화된 반응형 대응도 함께 진행했습니다.</p>
-                        <a href="https://kellylyyk-svg.github.io/The-Mountain-Village-Story/" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: inline-block;">Play Demo</a>
-                    </div>
-                    <div class="text-image" style="flex:1.5; display:flex; gap: 1rem; justify-content:center; align-items: center; max-height: 70vh;">
-                        <img src="./images/opt/webabb__webabb_mobile1.webp" alt="Mobile UI 1" style="width: auto; max-width: 30%; height: auto; max-height: 55vh; border-radius:12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); object-fit: contain;">
-                        <img src="./images/opt/webabb__webabb_mobile2.webp" alt="Mobile UI 2" style="width: auto; max-width: 30%; height: auto; max-height: 60vh; border-radius:12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); transform:translateY(3vh); object-fit: contain;">
-                        <img src="./images/opt/webabb__webbabb_mobile3.webp" alt="Mobile UI 3" style="width: auto; max-width: 30%; height: auto; max-height: 55vh; border-radius:12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); object-fit: contain;">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 2. Mobile App Section - Sticky Mockup Sequence -->
-        <section id="work-mobile" class="dynamic-section section-sticky-mobile">
-            
-            <!-- Mobile Section Intro -->
-            <div class="container mobile-section-intro">
-                <div class="intro-header">
-                    <img src="./images/opt/family-space-icon.webp" alt="Family Space Icon" style="width: 100px; height: 100px; border-radius: 20px; margin: 0 auto 1.5rem auto; display: block; object-fit: cover;">
-                    <span class="project-number">Project 01</span>
-                    <h2 class="dynamic-title" style="font-size: clamp(3rem, 5vw, 6rem); line-height:1.2; margin-bottom: 1.5rem; word-break: keep-all;">Family Space<br><span style="font-size: clamp(2rem, 3.5vw, 3.5rem); color: var(--accent-color);">Mobile App</span></h2>
-                    <p style="font-size: clamp(1rem, 1.2vw, 1.4rem); color: var(--text-secondary); max-width: 500px; margin: 0 auto; line-height: 1.6; word-break: keep-all;">가족 간의 소통을 돕고 일상을 공유하는 실시간 동기화 모바일 웹앱</p>
-                </div>
-                <div class="fs-case">
-                    <h3 class="fs-heading">가족 단톡방의 불편에서 시작했습니다.</h3>
-                    <ul class="fs-pairs fs-pairs-cards">
-                        <li><span class="fs-from">알림이 계속 울린다</span><span class="fs-to">가족 전용 공간</span></li>
-                        <li><span class="fs-from">공유한 링크를 못 찾는다</span><span class="fs-to">스크랩 보드</span></li>
-                        <li><span class="fs-from">장 볼 때 기억이 안 난다</span><span class="fs-to">공동 체크리스트</span></li>
-                        <li><span class="fs-from">서로 표현이 서툴다</span><span class="fs-to">가족 질문</span></li>
-                    </ul>
-                    <p class="fs-meta-line"><span>기획, UX/UI 디자인, 개발</span><span>Codex, Next.js, Supabase</span></p>
-                </div>
-            </div>
-
-            <div class="sticky-mobile-container">
-                <div class="mobile-mockup-wrapper">
-                    <div class="device-frame">
-                        <video src="./images/opt/familyspace__splash.mp4" poster="./images/opt/familyspace__splash_poster.webp" preload="none" data-lazy-play loop muted playsinline class="screen-img active" style="object-fit: contain;"></video>
-                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview1.webp" alt="Home Screen" class="screen-img">
-                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview3.webp" alt="Q&amp;A Screen" class="screen-img">
-                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview2.webp" alt="Checklist Screen" class="screen-img">
-                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview4.webp" alt="Scrapbook Screen" class="screen-img">
-                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview5.webp" alt="My Page Screen" class="screen-img">
-                    </div>
-                </div>
-                <div class="mobile-text-wrapper">
-                    <div class="mobile-step">
-                        <span class="step-num">01</span>
-                        <h3 style="word-break: keep-all;">Family Space 온보딩</h3>
-                        <p style="word-break: keep-all;">동물 캐릭터로 알아보는 우리 가족 성향</p>
-                    </div>
-                    <div class="mobile-step">
-                        <img class="step-shot" src="./images/opt/familyspace__preview1.webp" width="800" height="1545" alt="가족 메인 홈 화면" loading="lazy" decoding="async">
-                        <span class="step-num">02</span>
-                        <h3 style="word-break: keep-all;">우리 가족 메인 홈</h3>
-                        <p style="word-break: keep-all;">오늘의 질문과 일정, 할 일을 한 화면에</p>
-                    </div>
-                    <div class="mobile-step">
-                        <img class="step-shot" src="./images/opt/familyspace__preview3.webp" width="800" height="1545" alt="가족 질문 화면" loading="lazy" decoding="async">
-                        <span class="step-num">03</span>
-                        <h3 style="word-break: keep-all;">매일 갱신되는 릴레이 질문</h3>
-                        <p style="word-break: keep-all;">질문에 답하며 나누는 속마음</p>
-                    </div>
-                    <div class="mobile-step">
-                        <img class="step-shot" src="./images/opt/familyspace__preview2.webp" width="800" height="1545" alt="가족 체크리스트 화면" loading="lazy" decoding="async">
-                        <span class="step-num">04</span>
-                        <h3 style="word-break: keep-all;">실시간 공동 체크리스트</h3>
-                        <p style="word-break: keep-all;">떨어진 물건은 적어두고, 장 볼 때 바로 확인</p>
-                    </div>
-                    <div class="mobile-step">
-                        <img class="step-shot" src="./images/opt/familyspace__preview4.webp" width="800" height="1545" alt="가족 스크랩 화면" loading="lazy" decoding="async">
-                        <span class="step-num">05</span>
-                        <h3 style="word-break: keep-all;">우리 가족만의 스크랩북</h3>
-                        <p style="word-break: keep-all;">사진, 링크, 메모를 모아두고 다시 찾기</p>
-                    </div>
-                    <div class="mobile-step">
-                        <img class="step-shot" src="./images/opt/familyspace__preview5.webp" width="800" height="1545" alt="마이페이지 화면" loading="lazy" decoding="async">
-                        <span class="step-num">06</span>
-                        <h3 style="word-break: keep-all;">프로필 및 가족 관리</h3>
-                        <p style="word-break: keep-all;">초대 코드로 가족을 초대하고 프로필 꾸미기</p>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Family Space: iteration -->
-            <div class="container fs-case fs-iterate">
-                <div class="fs-compare">
-                    <figure>
-                        <figcaption>Before</figcaption>
-                        <div class="fs-phone"><img src="./images/opt/familyspace__home_before.webp" width="430" height="860" alt="처음 홈 화면: 질문, 일정, 장보기만 보임" loading="lazy" decoding="async"></div>
-                    </figure>
-                    <figure>
-                        <figcaption>After</figcaption>
-                        <div class="fs-phone"><img src="./images/opt/familyspace__home_after.webp" width="720" height="1624" alt="바뀐 홈 화면: 최근 스크랩이 추가됨" loading="lazy" decoding="async"><i class="fs-mark" aria-hidden="true"></i></div>
-                    </figure>
-                    <div class="fs-compare-text">
-                        <h3 class="fs-heading">가족이 써보고, 다시 고쳤습니다.</h3>
-                        <ul class="fs-pairs fs-pairs-rows">
-                            <li><span class="fs-from">스크랩 보기가 불편하다</span><span class="fs-to">홈에 최근 스크랩</span></li>
-                            <li><span class="fs-from">느리고 버벅인다</span><span class="fs-to">로딩 최적화</span></li>
-                            <li><span class="fs-from">알림이 안 온다</span><span class="fs-to">푸시 알림</span></li>
-                            <li><span class="fs-from">아이콘이 헷갈린다</span><span class="fs-to">아이콘 교체</span></li>
-                        </ul>
-                        <p class="fs-quote">“장 볼 때 너무 편해.”</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Mobile Section Outro (CTA) -->
-            <div class="container mobile-section-outro text-center">
-                <a href="https://app-familyspace.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-play-demo">
-                    <img loading="lazy" decoding="async" src="./images/opt/family-space-icon.webp" alt="Icon" style="width: 24px; height: 24px; border-radius: 6px; display: inline-block;">
-                    Family Space 앱 직접 체험해보기
-                </a>
-                <p class="cta-hint">가입 후 가족 공간을 만들면 체크리스트, 질문, 스크랩을 직접 써볼 수 있습니다.</p>
-            </div>
-        </section>
-
-        <!-- 2. Websites Section - 6 Item Grid -->
-        <!-- 2. Websites Section - Case Studies & Archives -->
+        <!-- BLOCK:web -->
+        <!-- Websites Section - Case Studies & Archives -->
         <section id="work-website" class="dynamic-section section-casestudy">
             <div class="container">
                 <div id="case-studies" class="websites-header text-center">
@@ -535,8 +397,10 @@
                 </div>
             </div>
         </section>
+        <!-- /BLOCK:web -->
 
-        <!-- 5. Detail & Banners & Freelance - Graphics Interactions -->
+        <!-- BLOCK:graphics -->
+        <!-- Detail & Banners & Freelance - Graphics Interactions -->
         <section id="work-others" class="dynamic-section section-others" style="padding-top: 10rem;">
             
             <div class="container text-center">
@@ -544,98 +408,7 @@
                 <p class="text-center" style="color: var(--text-secondary); margin-bottom: 6rem; word-break: keep-all;">다양한 시각적 경험을 설계한 그래픽 디자인 및 콘텐츠 아카이브입니다.</p>
             </div>
 
-            <!-- 1. Popup & Poster (GSAP Pinning Horizontal Scroll) -->
-            <div class="category-block int-popup-section" id="popup-poster">
-                <div class="int-popup-container">
-                    <!-- Left Pinned Text -->
-                    <div class="int-popup-left">
-                        <h3 class="popup-title">Popup & Poster</h3>
-                        <p class="popup-desc">팝업과 포스터 디자인 모음입니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
-                        <div class="mobile-swipe-hint">
-                            <span>👈 좌우로 스와이프하여 둘러보기 👉</span>
-                        </div>
-                    </div>
-                    <!-- Right Scrolling Row -->
-                    <div class="int-popup-right">
-                        <div class="popup-track">
-                            <!-- All vertical images -->
-                            <div class="popup-item popup-portrait" data-type="modal" data-img="./images/opt/popup_cheesecake.webp"><img loading="lazy" decoding="async" src="./images/opt/popup_cheesecake.webp" width="1122" height="1402" alt="무화과 얼그레이 바스크 치즈케이크 팝업"></div>
-                            <div class="popup-item popup-square" data-type="modal" data-img="./images/opt/popup_ampoule.webp?v=2"><img loading="lazy" decoding="async" src="./images/opt/popup_ampoule.webp?v=2" width="1080" height="1080" alt="속수분 72시간 코어 앰플 팝업"></div>
-                            <div class="popup-fig">
-                                <div class="popup-item popup-square" data-type="modal" data-img="./images/opt/popup_skin_clinic.webp"><img loading="lazy" decoding="async" src="./images/opt/popup_skin_clinic.webp" width="800" height="800" alt="피부과 투명 결광 광고 이미지"></div>
-                                <p class="popup-note">가상 브랜드 콘셉트 작업</p>
-                            </div>
-                            <div class="popup-fig">
-                                <div class="popup-item popup-square" data-type="modal" data-img="./images/opt/popup_eye_clinic.webp"><img loading="lazy" decoding="async" src="./images/opt/popup_eye_clinic.webp" width="800" height="800" alt="성형외과 눈성형 이벤트 썸네일"></div>
-                                <p class="popup-note">가상 브랜드 콘셉트 작업</p>
-                            </div>
-                            <div class="popup-item popup-wide" data-type="modal" data-img="./images/opt/popup_detail_service.webp"><img loading="lazy" decoding="async" src="./images/opt/popup_detail_service.webp" width="652" height="488" alt="상세페이지 디자인 홍보 이미지"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/poster1.webp"><img loading="lazy" decoding="async" src="./images/opt/poster1.webp" alt="Poster 1"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/poster2.webp"><img loading="lazy" decoding="async" src="./images/opt/poster2.webp" alt="Poster 2"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/poster3.webp"><img loading="lazy" decoding="async" src="./images/opt/poster3.webp" alt="Poster 3"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/poster4.webp"><img loading="lazy" decoding="async" src="./images/opt/poster4.webp" alt="Poster 4"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_1.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_1.webp" alt="Vertical Banner 1"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_2.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_2.webp" alt="Vertical Banner 2"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_3.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_3.webp" alt="Vertical Banner 3"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_4.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_4.webp" alt="Vertical Banner 4"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_5.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_5.webp" alt="Vertical Banner 5"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_6.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_6.webp" alt="Vertical Banner 6"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_7.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_7.webp" alt="Vertical Banner 7"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_8.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_8.webp" alt="Vertical Banner 8"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_9.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_9.webp" alt="Vertical Banner 9"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_10.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_10.webp" alt="Vertical Banner 10"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_c_2.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_c_2.webp" alt="Popup Banner 1"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_c_3.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_c_3.webp" alt="Popup Banner 2"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_c_4.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_c_4.webp" alt="Popup Banner 3"></div>
-                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_c_5.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_c_5.webp" alt="Popup Banner 4"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. Promotional Banners (Double Infinite Marquee) -->
-            <div id="promotional-banners" class="category-block int-banner-section" style="position: relative;">
-                <img loading="lazy" decoding="async" src="./images/opt/butterfly3.webp" class="floating-graphic graphic-3" alt="Butterfly Graphic">
-                <!-- graphic-4 removed temporarily -->
-                <div class="container text-center" style="margin-bottom: 4rem;">
-                    <h3 class="banner-title">Promotional Banners</h3>
-                    <p class="banner-desc">프로모션 가로 배너 디자인 모음입니다. 배너를 누르면 크게 볼 수 있습니다.</p>
-                </div>
-                
-                <!-- Top Track (Moves Left) -->
-                <div class="marquee-wrapper">
-                    <div class="marquee-track track-left">
-                        <!-- Set 1 -->
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_h_1.webp"><img width="600" height="250" loading="lazy" decoding="async" src="./images/opt/banners__banner_h_1.webp" alt="Banner"></div>
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_1.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_1.webp" alt="Banner"></div>
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_h_2.webp"><img width="600" height="250" loading="lazy" decoding="async" src="./images/opt/banners__banner_h_2.webp" alt="Banner"></div>
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_h_3.webp"><img width="600" height="250" loading="lazy" decoding="async" src="./images/opt/banners__banner_h_3.webp" alt="Banner"></div>
-                        <!-- Set 2 (Duplicate for infinite loop) -->
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_h_1.webp"><img width="600" height="250" loading="lazy" decoding="async" src="./images/opt/banners__banner_h_1.webp" alt="Banner"></div>
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_1.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_1.webp" alt="Banner"></div>
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_h_2.webp"><img width="600" height="250" loading="lazy" decoding="async" src="./images/opt/banners__banner_h_2.webp" alt="Banner"></div>
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_h_3.webp"><img width="600" height="250" loading="lazy" decoding="async" src="./images/opt/banners__banner_h_3.webp" alt="Banner"></div>
-                    </div>
-                </div>
-
-                <!-- Bottom Track (Moves Right) -->
-                <div class="marquee-wrapper" style="margin-top: 3rem;">
-                    <div class="marquee-track track-right">
-                        <!-- Set 1 -->
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_6.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_6.webp" alt="Banner"></div>
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_7.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_7.webp" alt="Banner"></div>
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_8.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_8.webp" alt="Banner"></div>
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_9.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_9.webp" alt="Banner"></div>
-                        <!-- Set 2 (Duplicate for infinite loop) -->
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_6.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_6.webp" alt="Banner"></div>
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_7.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_7.webp" alt="Banner"></div>
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_8.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_8.webp" alt="Banner"></div>
-                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_9.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_9.webp" alt="Banner"></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 3. E-Commerce & Detail Pages (Horizontal Scroll/Drag) -->
+            <!-- E-Commerce & Detail Pages (Horizontal Scroll/Drag) -->
             <div id="detail-pages" class="category-block int-detail-section" style="position: relative;">
                 <img loading="lazy" decoding="async" src="./images/opt/butterfly3.webp" class="floating-graphic graphic-7" alt="Butterfly Graphic">
                 <div class="container text-center" style="margin-bottom: 4rem;">
@@ -688,8 +461,246 @@
                     </div>
                 </div>
             </div>
-            
+
+            <!-- Popup & Poster (GSAP Pinning Horizontal Scroll) -->
+            <div class="category-block int-popup-section" id="popup-poster">
+                <div class="int-popup-container">
+                    <!-- Left Pinned Text -->
+                    <div class="int-popup-left">
+                        <h3 class="popup-title">Popup & Poster</h3>
+                        <p class="popup-desc">팝업과 포스터 디자인 모음입니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
+                        <div class="mobile-swipe-hint">
+                            <span>👈 좌우로 스와이프하여 둘러보기 👉</span>
+                        </div>
+                    </div>
+                    <!-- Right Scrolling Row -->
+                    <div class="int-popup-right">
+                        <div class="popup-track">
+                            <!-- All vertical images -->
+                            <div class="popup-item popup-portrait" data-type="modal" data-img="./images/opt/popup_cheesecake.webp"><img loading="lazy" decoding="async" src="./images/opt/popup_cheesecake.webp" width="1122" height="1402" alt="무화과 얼그레이 바스크 치즈케이크 팝업"></div>
+                            <div class="popup-item popup-square" data-type="modal" data-img="./images/opt/popup_ampoule.webp?v=2"><img loading="lazy" decoding="async" src="./images/opt/popup_ampoule.webp?v=2" width="1080" height="1080" alt="속수분 72시간 코어 앰플 팝업"></div>
+                            <div class="popup-fig">
+                                <div class="popup-item popup-square" data-type="modal" data-img="./images/opt/popup_skin_clinic.webp"><img loading="lazy" decoding="async" src="./images/opt/popup_skin_clinic.webp" width="800" height="800" alt="피부과 투명 결광 광고 이미지"></div>
+                                <p class="popup-note">가상 브랜드 콘셉트 작업</p>
+                            </div>
+                            <div class="popup-fig">
+                                <div class="popup-item popup-square" data-type="modal" data-img="./images/opt/popup_eye_clinic.webp"><img loading="lazy" decoding="async" src="./images/opt/popup_eye_clinic.webp" width="800" height="800" alt="성형외과 눈성형 이벤트 썸네일"></div>
+                                <p class="popup-note">가상 브랜드 콘셉트 작업</p>
+                            </div>
+                            <div class="popup-item popup-wide" data-type="modal" data-img="./images/opt/popup_detail_service.webp"><img loading="lazy" decoding="async" src="./images/opt/popup_detail_service.webp" width="652" height="488" alt="상세페이지 디자인 홍보 이미지"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/poster1.webp"><img loading="lazy" decoding="async" src="./images/opt/poster1.webp" alt="Poster 1"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/poster2.webp"><img loading="lazy" decoding="async" src="./images/opt/poster2.webp" alt="Poster 2"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/poster3.webp"><img loading="lazy" decoding="async" src="./images/opt/poster3.webp" alt="Poster 3"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/poster4.webp"><img loading="lazy" decoding="async" src="./images/opt/poster4.webp" alt="Poster 4"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_1.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_1.webp" alt="Vertical Banner 1"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_2.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_2.webp" alt="Vertical Banner 2"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_3.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_3.webp" alt="Vertical Banner 3"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_4.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_4.webp" alt="Vertical Banner 4"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_5.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_5.webp" alt="Vertical Banner 5"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_6.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_6.webp" alt="Vertical Banner 6"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_7.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_7.webp" alt="Vertical Banner 7"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_8.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_8.webp" alt="Vertical Banner 8"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_9.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_9.webp" alt="Vertical Banner 9"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_v_10.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_v_10.webp" alt="Vertical Banner 10"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_c_2.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_c_2.webp" alt="Popup Banner 1"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_c_3.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_c_3.webp" alt="Popup Banner 2"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_c_4.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_c_4.webp" alt="Popup Banner 3"></div>
+                            <div class="popup-item" data-type="modal" data-img="./images/opt/banners__banner_c_5.webp"><img loading="lazy" decoding="async" src="./images/opt/banners__banner_c_5.webp" alt="Popup Banner 4"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Promotional Banners (Double Infinite Marquee) -->
+            <div id="promotional-banners" class="category-block int-banner-section" style="position: relative;">
+                <img loading="lazy" decoding="async" src="./images/opt/butterfly3.webp" class="floating-graphic graphic-3" alt="Butterfly Graphic">
+                <!-- graphic-4 removed temporarily -->
+                <div class="container text-center" style="margin-bottom: 4rem;">
+                    <h3 class="banner-title">Promotional Banners</h3>
+                    <p class="banner-desc">프로모션 가로 배너 디자인 모음입니다. 배너를 누르면 크게 볼 수 있습니다.</p>
+                </div>
+                
+                <!-- Top Track (Moves Left) -->
+                <div class="marquee-wrapper">
+                    <div class="marquee-track track-left">
+                        <!-- Set 1 -->
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_h_1.webp"><img width="600" height="250" loading="lazy" decoding="async" src="./images/opt/banners__banner_h_1.webp" alt="Banner"></div>
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_1.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_1.webp" alt="Banner"></div>
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_h_2.webp"><img width="600" height="250" loading="lazy" decoding="async" src="./images/opt/banners__banner_h_2.webp" alt="Banner"></div>
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_h_3.webp"><img width="600" height="250" loading="lazy" decoding="async" src="./images/opt/banners__banner_h_3.webp" alt="Banner"></div>
+                        <!-- Set 2 (Duplicate for infinite loop) -->
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_h_1.webp"><img width="600" height="250" loading="lazy" decoding="async" src="./images/opt/banners__banner_h_1.webp" alt="Banner"></div>
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_1.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_1.webp" alt="Banner"></div>
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_h_2.webp"><img width="600" height="250" loading="lazy" decoding="async" src="./images/opt/banners__banner_h_2.webp" alt="Banner"></div>
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_h_3.webp"><img width="600" height="250" loading="lazy" decoding="async" src="./images/opt/banners__banner_h_3.webp" alt="Banner"></div>
+                    </div>
+                </div>
+
+                <!-- Bottom Track (Moves Right) -->
+                <div class="marquee-wrapper" style="margin-top: 3rem;">
+                    <div class="marquee-track track-right">
+                        <!-- Set 1 -->
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_6.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_6.webp" alt="Banner"></div>
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_7.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_7.webp" alt="Banner"></div>
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_8.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_8.webp" alt="Banner"></div>
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_9.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_9.webp" alt="Banner"></div>
+                        <!-- Set 2 (Duplicate for infinite loop) -->
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_6.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_6.webp" alt="Banner"></div>
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_7.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_7.webp" alt="Banner"></div>
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_8.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_8.webp" alt="Banner"></div>
+                        <div class="marquee-item" data-type="modal" data-img="./images/opt/banners__banner_c_9.webp"><img width="1942" height="809" loading="lazy" decoding="async" src="./images/opt/banners__banner_c_9.webp" alt="Banner"></div>
+                    </div>
+                </div>
+            </div>
         </section>
+        <!-- /BLOCK:graphics -->
+
+        <!-- BLOCK:app -->
+        <!-- Mobile App Section - Sticky Mockup Sequence -->
+        <section id="work-mobile" class="dynamic-section section-sticky-mobile">
+            
+            <!-- Mobile Section Intro -->
+            <div class="container mobile-section-intro">
+                <div class="intro-header">
+                    <img src="./images/opt/family-space-icon.webp" alt="Family Space Icon" style="width: 100px; height: 100px; border-radius: 20px; margin: 0 auto 1.5rem auto; display: block; object-fit: cover;">
+                    <span class="project-number">Personal Project</span>
+                    <h2 class="dynamic-title" style="font-size: clamp(3rem, 5vw, 6rem); line-height:1.2; margin-bottom: 1.5rem; word-break: keep-all;">Family Space<br><span style="font-size: clamp(2rem, 3.5vw, 3.5rem); color: var(--accent-color);">Mobile App</span></h2>
+                    <p style="font-size: clamp(1rem, 1.2vw, 1.4rem); color: var(--text-secondary); max-width: 500px; margin: 0 auto; line-height: 1.6; word-break: keep-all;">가족 간의 소통을 돕고 일상을 공유하는 실시간 동기화 모바일 웹앱</p>
+                </div>
+                <div class="fs-case">
+                    <h3 class="fs-heading">가족 단톡방의 불편에서 시작했습니다.</h3>
+                    <ul class="fs-pairs fs-pairs-cards">
+                        <li><span class="fs-from">알림이 계속 울린다</span><span class="fs-to">가족 전용 공간</span></li>
+                        <li><span class="fs-from">공유한 링크를 못 찾는다</span><span class="fs-to">스크랩 보드</span></li>
+                        <li><span class="fs-from">장 볼 때 기억이 안 난다</span><span class="fs-to">공동 체크리스트</span></li>
+                        <li><span class="fs-from">서로 표현이 서툴다</span><span class="fs-to">가족 질문</span></li>
+                    </ul>
+                    <p class="fs-meta-line"><span>기획, UX/UI 디자인, 개발</span><span>Codex, Next.js, Supabase</span></p>
+                </div>
+            </div>
+
+            <div class="sticky-mobile-container">
+                <div class="mobile-mockup-wrapper">
+                    <div class="device-frame">
+                        <video src="./images/opt/familyspace__splash.mp4" poster="./images/opt/familyspace__splash_poster.webp" preload="none" data-lazy-play loop muted playsinline class="screen-img active" style="object-fit: contain;"></video>
+                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview1.webp" alt="Home Screen" class="screen-img">
+                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview3.webp" alt="Q&amp;A Screen" class="screen-img">
+                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview2.webp" alt="Checklist Screen" class="screen-img">
+                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview4.webp" alt="Scrapbook Screen" class="screen-img">
+                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview5.webp" alt="My Page Screen" class="screen-img">
+                    </div>
+                </div>
+                <div class="mobile-text-wrapper">
+                    <div class="mobile-step">
+                        <span class="step-num">01</span>
+                        <h3 style="word-break: keep-all;">Family Space 온보딩</h3>
+                        <p style="word-break: keep-all;">동물 캐릭터로 알아보는 우리 가족 성향</p>
+                    </div>
+                    <div class="mobile-step">
+                        <img class="step-shot" src="./images/opt/familyspace__preview1.webp" width="800" height="1545" alt="가족 메인 홈 화면" loading="lazy" decoding="async">
+                        <span class="step-num">02</span>
+                        <h3 style="word-break: keep-all;">우리 가족 메인 홈</h3>
+                        <p style="word-break: keep-all;">오늘의 질문과 일정, 할 일을 한 화면에</p>
+                    </div>
+                    <div class="mobile-step">
+                        <img class="step-shot" src="./images/opt/familyspace__preview3.webp" width="800" height="1545" alt="가족 질문 화면" loading="lazy" decoding="async">
+                        <span class="step-num">03</span>
+                        <h3 style="word-break: keep-all;">매일 갱신되는 릴레이 질문</h3>
+                        <p style="word-break: keep-all;">질문에 답하며 나누는 속마음</p>
+                    </div>
+                    <div class="mobile-step">
+                        <img class="step-shot" src="./images/opt/familyspace__preview2.webp" width="800" height="1545" alt="가족 체크리스트 화면" loading="lazy" decoding="async">
+                        <span class="step-num">04</span>
+                        <h3 style="word-break: keep-all;">실시간 공동 체크리스트</h3>
+                        <p style="word-break: keep-all;">떨어진 물건은 적어두고, 장 볼 때 바로 확인</p>
+                    </div>
+                    <div class="mobile-step">
+                        <img class="step-shot" src="./images/opt/familyspace__preview4.webp" width="800" height="1545" alt="가족 스크랩 화면" loading="lazy" decoding="async">
+                        <span class="step-num">05</span>
+                        <h3 style="word-break: keep-all;">우리 가족만의 스크랩북</h3>
+                        <p style="word-break: keep-all;">사진, 링크, 메모를 모아두고 다시 찾기</p>
+                    </div>
+                    <div class="mobile-step">
+                        <img class="step-shot" src="./images/opt/familyspace__preview5.webp" width="800" height="1545" alt="마이페이지 화면" loading="lazy" decoding="async">
+                        <span class="step-num">06</span>
+                        <h3 style="word-break: keep-all;">프로필 및 가족 관리</h3>
+                        <p style="word-break: keep-all;">초대 코드로 가족을 초대하고 프로필 꾸미기</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Family Space: iteration -->
+            <div class="container fs-case fs-iterate">
+                <div class="fs-compare">
+                    <figure>
+                        <figcaption>Before</figcaption>
+                        <div class="fs-phone"><img src="./images/opt/familyspace__home_before.webp" width="430" height="860" alt="처음 홈 화면: 질문, 일정, 장보기만 보임" loading="lazy" decoding="async"></div>
+                    </figure>
+                    <figure>
+                        <figcaption>After</figcaption>
+                        <div class="fs-phone"><img src="./images/opt/familyspace__home_after.webp" width="720" height="1624" alt="바뀐 홈 화면: 최근 스크랩이 추가됨" loading="lazy" decoding="async"><i class="fs-mark" aria-hidden="true"></i></div>
+                    </figure>
+                    <div class="fs-compare-text">
+                        <h3 class="fs-heading">가족이 써보고, 다시 고쳤습니다.</h3>
+                        <ul class="fs-pairs fs-pairs-rows">
+                            <li><span class="fs-from">스크랩 보기가 불편하다</span><span class="fs-to">홈에 최근 스크랩</span></li>
+                            <li><span class="fs-from">느리고 버벅인다</span><span class="fs-to">로딩 최적화</span></li>
+                            <li><span class="fs-from">알림이 안 온다</span><span class="fs-to">푸시 알림</span></li>
+                            <li><span class="fs-from">아이콘이 헷갈린다</span><span class="fs-to">아이콘 교체</span></li>
+                        </ul>
+                        <p class="fs-quote">“장 볼 때 너무 편해.”</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Section Outro (CTA) -->
+            <div class="container mobile-section-outro text-center">
+                <a href="https://app-familyspace.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-play-demo">
+                    <img loading="lazy" decoding="async" src="./images/opt/family-space-icon.webp" alt="Icon" style="width: 24px; height: 24px; border-radius: 6px; display: inline-block;">
+                    Family Space 앱 직접 체험해보기
+                </a>
+                <p class="cta-hint">가입 후 가족 공간을 만들면 체크리스트, 질문, 스크랩을 직접 써볼 수 있습니다.</p>
+            </div>
+        </section>
+        <!-- /BLOCK:app -->
+
+        <!-- BLOCK:game -->
+        <!-- Web App (Game) Section - Horizontal Scroll -->
+        <section id="work-webapp" class="dynamic-section section-horizontal">
+            <div class="horizontal-container">
+                <div class="horizontal-panel intro-panel" style="display:flex; flex-direction:row; align-items:center; justify-content:space-between; padding: 0 5vw; gap: 4rem; position: relative;">
+                    <!-- 배경 장식 (은은한 빛 번짐) -->
+                    <div style="position:absolute; top:50%; left:20%; width:60vw; height:60vw; background:radial-gradient(circle, rgba(59,130,246,0.1) 0%, transparent 70%); transform:translate(-50%, -50%); z-index:0; pointer-events:none;"></div>
+                    
+                    <div class="intro-text" style="flex: 0 0 45%; z-index:1;">
+                        <h2 class="dynamic-title" style="font-size: clamp(3rem, 5vw, 6rem); line-height:1.2; margin-bottom: 1.5rem; word-break: keep-all;">계절이 머무는 집<br><span style="font-size: clamp(2rem, 3.5vw, 3.5rem); color: var(--accent-color);">Web Visual Novel</span></h2>
+                        <p style="font-size: clamp(1rem, 1.2vw, 1.35rem); color: var(--text-secondary); max-width: 520px; line-height: 1.7; word-break: keep-all;">도시 생활에 지친 주인공이 산골 마을에 정착해 사계절을 보내며, 주민들과의 교류와 다양한 일상을 통해 호감도 및 능력치를 쌓아가고 선택에 따라 다채로운 결말을 맞이하는 생활 관리형 비주얼 노벨 웹 게임입니다.</p>
+                    </div>
+                    <div class="intro-image" style="flex: 0 0 55%; position:relative; z-index:1; display:flex; align-items:center; justify-content: flex-start;">
+                        <img src="./images/opt/webabb__webabb1.webp" alt="Intro Screenshot" style="width: 100%; height: auto; max-height: 70vh; border-radius: 20px; box-shadow: -20px 20px 60px rgba(0,0,0,0.8); object-fit: contain; object-position: left center;">
+                    </div>
+                </div>
+                <div class="horizontal-panel mockup-panel">
+                    <!-- Game UI mockups floating -->
+                    <video src="./images/opt/webabb__full.mp4" poster="./images/opt/webabb__full_poster.webp" preload="none" data-lazy-play loop muted playsinline class="float-img img1" style="object-fit:cover; aspect-ratio:16/9;"></video>
+                    <img src="./images/opt/webabb__webabb2.webp" alt="Game Dashboard UI" class="float-img img2">
+                    <video src="./images/opt/webabb__short.mp4" poster="./images/opt/webabb__short_poster.webp" preload="none" data-lazy-play loop muted playsinline class="float-img img3" style="object-fit:cover; aspect-ratio:16/9;"></video>
+                </div>
+                <div class="horizontal-panel text-panel" style="display:flex; flex-direction:row; align-items:center; gap: 4rem; padding: 0 5vw;">
+                    <div class="text-content" style="flex:1; min-width: 350px;">
+                        <h3 style="font-size: clamp(2rem, 3vw, 3rem); margin-bottom: 1.5rem; color: var(--accent-color); word-break: keep-all;">AI Collaboration & Creative Dev</h3>
+                        <p style="font-size: clamp(0.95rem, 1.15vw, 1.3rem); line-height: 1.7; margin-bottom: 2rem; color: var(--text-secondary); word-break: keep-all;">기획부터 코딩까지 CODEX와 생성형 AI를 창작 파트너로 활용하여 완성했습니다. AI와 함께 아이디어를 구체화하고 배경 일러스트, UI 컴포넌트, 아이콘, 캐릭터 스프라이트 시트 등 전반적인 게임 에셋을 제작 및 정제하여 순수 웹 기술로 구현했습니다.<br><br>또한 브라우저 환경에서도 몰입감 있는 플레이를 경험할 수 있도록 모바일 뷰에 최적화된 반응형 대응도 함께 진행했습니다.</p>
+                        <a href="https://kellylyyk-svg.github.io/The-Mountain-Village-Story/" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: inline-block;">Play Demo</a>
+                    </div>
+                    <div class="text-image" style="flex:1.5; display:flex; gap: 1rem; justify-content:center; align-items: center; max-height: 70vh;">
+                        <img src="./images/opt/webabb__webabb_mobile1.webp" alt="Mobile UI 1" style="width: auto; max-width: 30%; height: auto; max-height: 55vh; border-radius:12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); object-fit: contain;">
+                        <img src="./images/opt/webabb__webabb_mobile2.webp" alt="Mobile UI 2" style="width: auto; max-width: 30%; height: auto; max-height: 60vh; border-radius:12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); transform:translateY(3vh); object-fit: contain;">
+                        <img src="./images/opt/webabb__webbabb_mobile3.webp" alt="Mobile UI 3" style="width: auto; max-width: 30%; height: auto; max-height: 55vh; border-radius:12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); object-fit: contain;">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- /BLOCK:game -->
 
         <!-- Contact & Footer Section -->
         <section class="contact-section" id="contact">
@@ -726,7 +737,7 @@
     <!-- Water Drop Cursor & Dot -->
     <div class="cursor-dot"></div>
 
-    <script src="script/main_v2.js"></script>
+    <script src="script/main_v2.js?v=2"></script>
     <script>
         // 화면 근처에 왔을 때만 영상을 불러와 재생하고, 벗어나면 멈춤
         (function () {

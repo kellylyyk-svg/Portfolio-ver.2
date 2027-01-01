@@ -322,39 +322,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             scrub: true, // 스크롤 동기화
                             animation: anim,
                             end: () => "+=" + trackWidth,
-                            onLeave: () => {
-                                // 화면 떨림 방지
-                                const nextSection = document.querySelector('.int-banner-section');
-                                let targetTop = 0;
-                                if (nextSection) {
-                                    targetTop = nextSection.getBoundingClientRect().top;
-                                }
-                                
-                                // 1. Kill ScrollTrigger (removes pin spacing)
-                                st.kill();
-                                
-                                // 2. Clear GSAP transform
-                                gsap.set(track, { clearProps: "x" });
-                                
-                                // 3. Enable native horizontal scroll
-                                rightContainer.style.overflowX = 'auto';
-                                rightContainer.classList.add('drag-scroll-container');
-                                rightContainer.style.scrollbarWidth = 'none';
-                                
-                                // 4. Restore scroll state visually
-                                rightContainer.scrollLeft = maxScroll;
-                                
-                                // 5. Adjust window scroll to perfectly match visual state before kill
-                                if (nextSection) {
-                                    const newTop = nextSection.getBoundingClientRect().top;
-                                    const diff = newTop - targetTop;
-                                    window.scrollBy(0, diff);
-                                }
-                                
-                                // 6. Enable drag to scroll
-                                enableDragScroll(rightContainer);
-                                rightContainer.style.cursor = 'grab';
-                            }
+                            invalidateOnRefresh: true
                         });
                     }
                 }
@@ -389,6 +357,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
             }
         }
+
+        // Sections can be in any order, so measure the triggers from top to bottom
+        ScrollTrigger.sort();
+        ScrollTrigger.refresh();
     }
 });
 /* ==========================================================================
