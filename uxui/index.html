@@ -18,7 +18,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Great+Vibes&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
     <!-- CSS -->
-    <link rel="stylesheet" href="../css/style_v2.css?v=20270101g">
+    <link rel="stylesheet" href="../css/style_v2.css?v=20270101i">
     <!-- GSAP for Animations -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
@@ -609,13 +609,17 @@
                 </div>
             </div>
 
-            <!-- Popup & Poster (GSAP Pinning Horizontal Scroll) -->
+            <!-- Popup & Poster (Carousel) -->
             <div class="category-block int-popup-section" id="popup-poster">
                 <div class="int-popup-container">
                     <!-- Left Pinned Text -->
                     <div class="int-popup-left">
                         <h3 class="popup-title">Popup & Poster</h3>
                         <p class="popup-desc">팝업과 포스터 디자인 모음입니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
+                        <div class="popup-arrows">
+                            <button type="button" class="popup-arrow" data-dir="-1" aria-label="이전 작업">←</button>
+                            <button type="button" class="popup-arrow" data-dir="1" aria-label="다음 작업">→</button>
+                        </div>
                         <div class="mobile-swipe-hint">
                             <span>👈 좌우로 스와이프하여 둘러보기 👉</span>
                         </div>
@@ -623,7 +627,6 @@
                     <!-- Right Scrolling Row -->
                     <div class="int-popup-right">
                         <div class="popup-track">
-                            <!-- All vertical images -->
                             <div class="popup-item popup-portrait" data-type="modal" data-img="../images/opt/popup_cheesecake.webp"><img loading="lazy" decoding="async" src="../images/opt/popup_cheesecake.webp" width="1122" height="1402" alt="무화과 얼그레이 바스크 치즈케이크 팝업"></div>
                             <div class="popup-item popup-square" data-type="modal" data-img="../images/opt/popup_ampoule.webp?v=2"><img loading="lazy" decoding="async" src="../images/opt/popup_ampoule.webp?v=2" width="1080" height="1080" alt="속수분 72시간 코어 앰플 팝업"></div>
                             <div class="popup-fig">
@@ -634,26 +637,31 @@
                                 <div class="popup-item popup-square" data-type="modal" data-img="../images/opt/popup_eye_clinic.webp"><img loading="lazy" decoding="async" src="../images/opt/popup_eye_clinic.webp" width="800" height="800" alt="성형외과 눈성형 이벤트 썸네일"></div>
                                 <p class="popup-note">가상 브랜드 콘셉트 작업</p>
                             </div>
-                            <div class="popup-item popup-wide" data-type="modal" data-img="../images/opt/popup_detail_service.webp"><img loading="lazy" decoding="async" src="../images/opt/popup_detail_service.webp" width="652" height="488" alt="상세페이지 디자인 홍보 이미지"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/poster1.webp"><img loading="lazy" decoding="async" src="../images/opt/poster1.webp" alt="Poster 1"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/poster2.webp"><img loading="lazy" decoding="async" src="../images/opt/poster2.webp" alt="Poster 2"></div>
                             <div class="popup-item" data-type="modal" data-img="../images/opt/poster3.webp"><img loading="lazy" decoding="async" src="../images/opt/poster3.webp" alt="Poster 3"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/poster4.webp"><img loading="lazy" decoding="async" src="../images/opt/poster4.webp" alt="Poster 4"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_v_1.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_1.webp" alt="Vertical Banner 1"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_v_2.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_2.webp" alt="Vertical Banner 2"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_v_3.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_3.webp" alt="Vertical Banner 3"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_v_4.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_4.webp" alt="Vertical Banner 4"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_v_5.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_5.webp" alt="Vertical Banner 5"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_v_6.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_6.webp" alt="Vertical Banner 6"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_v_7.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_7.webp" alt="Vertical Banner 7"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_v_8.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_8.webp" alt="Vertical Banner 8"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_v_9.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_9.webp" alt="Vertical Banner 9"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_v_10.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_10.webp" alt="Vertical Banner 10"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_c_2.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_c_2.webp" alt="Popup Banner 1"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_c_3.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_c_3.webp" alt="Popup Banner 2"></div>
                             <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_c_4.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_c_4.webp" alt="Popup Banner 3"></div>
-                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_c_5.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_c_5.webp" alt="Popup Banner 4"></div>
+                            <div class="popup-item" data-type="modal" data-img="../images/opt/banners__banner_c_2.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_c_2.webp" alt="Popup Banner 1"></div>
+                            <div class="popup-item" data-type="modal" data-img="../images/opt/poster2.webp"><img loading="lazy" decoding="async" src="../images/opt/poster2.webp" alt="Poster 2"></div>
                         </div>
+                    </div>
+                </div>
+                <div class="popup-more">
+                    <button type="button" class="popup-more-btn" aria-expanded="false" aria-controls="popup-more-grid">작업 15개 더 보기</button>
+                    <div id="popup-more-grid" class="popup-more-grid" hidden>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/popup_detail_service.webp"><img loading="lazy" decoding="async" src="../images/opt/popup_detail_service.webp" width="652" height="488" alt="상세페이지 디자인 홍보 이미지"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/poster1.webp"><img loading="lazy" decoding="async" src="../images/opt/poster1.webp" alt="Poster 1"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/poster4.webp"><img loading="lazy" decoding="async" src="../images/opt/poster4.webp" alt="Poster 4"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/banners__banner_v_1.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_1.webp" alt="Vertical Banner 1"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/banners__banner_v_2.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_2.webp" alt="Vertical Banner 2"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/banners__banner_v_3.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_3.webp" alt="Vertical Banner 3"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/banners__banner_v_4.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_4.webp" alt="Vertical Banner 4"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/banners__banner_v_5.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_5.webp" alt="Vertical Banner 5"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/banners__banner_v_6.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_6.webp" alt="Vertical Banner 6"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/banners__banner_v_7.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_7.webp" alt="Vertical Banner 7"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/banners__banner_v_8.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_8.webp" alt="Vertical Banner 8"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/banners__banner_v_9.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_9.webp" alt="Vertical Banner 9"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/banners__banner_v_10.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_v_10.webp" alt="Vertical Banner 10"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/banners__banner_c_3.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_c_3.webp" alt="Popup Banner 2"></div>
+                        <div class="popup-item popup-small" data-type="modal" data-img="../images/opt/banners__banner_c_5.webp"><img loading="lazy" decoding="async" src="../images/opt/banners__banner_c_5.webp" alt="Popup Banner 4"></div>
                     </div>
                 </div>
             </div>
@@ -737,7 +745,7 @@
     <!-- Water Drop Cursor & Dot -->
     <div class="cursor-dot"></div>
 
-    <script src="../script/main_v2.js?v=2"></script>
+    <script src="../script/main_v2.js?v=3"></script>
     <script>
         // 화면 근처에 왔을 때만 영상을 불러와 재생하고, 벗어나면 멈춤
         (function () {

@@ -297,35 +297,20 @@ document.addEventListener("DOMContentLoaded", () => {
         const detailSlider = document.querySelector('.int-detail-gallery');
         if (detailSlider) enableDragScroll(detailSlider);
 
-        // --- 5.8 Graphics: Popup GSAP Pin (One-way + Drag Fallback) ---
-        const popupSection = document.querySelector('.int-popup-section');
-        if (popupSection) {
-            ScrollTrigger.matchMedia({
-                "(min-width: 769px)": function() {
-                    const track = popupSection.querySelector('.popup-track');
-                    const rightContainer = popupSection.querySelector('.int-popup-right');
-                    
-                    if (track && rightContainer) {
-                        const trackWidth = track.scrollWidth;
-                        // 여백 보정
-                        const extraPadding = window.innerWidth * 0.05;
-                        const maxScroll = trackWidth - rightContainer.clientWidth + extraPadding;
-                        
-                        let anim = gsap.to(track, {
-                            x: -maxScroll,
-                            ease: "none"
-                        });
-                        
-                        let st = ScrollTrigger.create({
-                            trigger: popupSection,
-                            pin: true,
-                            scrub: true, // 스크롤 동기화
-                            animation: anim,
-                            end: () => "+=" + trackWidth,
-                            invalidateOnRefresh: true
-                        });
-                    }
-                }
+        // --- 5.8 Graphics: Popup carousel (arrows + more) ---
+        document.querySelectorAll('.popup-arrow').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                popupRight.scrollBy({ left: btn.dataset.dir * popupRight.clientWidth * 0.7, behavior: 'smooth' });
+            });
+        });
+        const moreBtn = document.querySelector('.popup-more-btn');
+        const moreGrid = document.getElementById('popup-more-grid');
+        if (moreBtn && moreGrid) {
+            moreBtn.addEventListener('click', () => {
+                moreGrid.hidden = !moreGrid.hidden;
+                moreBtn.setAttribute('aria-expanded', String(!moreGrid.hidden));
+                moreBtn.textContent = moreGrid.hidden ? '작업 15개 더 보기' : '접기';
+                ScrollTrigger.refresh();
             });
         }
 
