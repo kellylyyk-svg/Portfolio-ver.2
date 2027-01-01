@@ -18,7 +18,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Great+Vibes&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style_v2.css?v=20270101b">
+    <link rel="stylesheet" href="css/style_v2.css?v=20270101d">
     <!-- GSAP for Animations -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
@@ -210,23 +210,15 @@
                     <h2 class="dynamic-title" style="font-size: clamp(3rem, 5vw, 6rem); line-height:1.2; margin-bottom: 1.5rem; word-break: keep-all;">Family Space<br><span style="font-size: clamp(2rem, 3.5vw, 3.5rem); color: var(--accent-color);">Mobile App</span></h2>
                     <p style="font-size: clamp(1rem, 1.2vw, 1.4rem); color: var(--text-secondary); max-width: 500px; margin: 0 auto; line-height: 1.6; word-break: keep-all;">가족 간의 소통을 돕고 일상을 공유하는 실시간 동기화 모바일 웹앱</p>
                 </div>
-                <div class="intro-details timeline-style">
-                    <div class="timeline-line"></div>
-                    <div class="intro-item">
-                        <span class="timeline-dot"></span>
-                        <h4>Why (기획 의도)</h4>
-                        <p>현대 사회에서 줄어드는 가족 간의 대화를 자연스럽게 유도하고, 서로의 일상을 부담 없이 공유할 수 있는 프라이빗한 공간을 만들고자 기획했습니다.</p>
-                    </div>
-                    <div class="intro-item">
-                        <span class="timeline-dot"></span>
-                        <h4>How (제작 방식)</h4>
-                         <p>기획부터 개발까지 AI 코딩 파트너 Codex를 파트너로 삼아 처음부터 끝까지 함께 작업했습니다. 아이디어를 직접 코드로 구현하는 새로운 방식으로 완성한 프로젝트입니다.</p>
-                    </div>
-                    <div class="intro-item">
-                        <span class="timeline-dot"></span>
-                        <h4>Design (디자인 철학)</h4>
-                        <p>전 연령대가 거부감 없이 사용할 수 있도록 각진 요소를 배제하고 둥근 모서리(Round Corner)와 알록달록하면서도 따뜻하고 밝은 색감들을 조화롭게 어우러지게 배치하여 친근하고 생동감 있는 분위기를 연출했습니다.</p>
-                    </div>
+                <div class="fs-case">
+                    <h3 class="fs-heading">가족 단톡방의 불편에서 시작했습니다.</h3>
+                    <ul class="fs-pairs fs-pairs-cards">
+                        <li><span class="fs-from">알림이 계속 울린다</span><span class="fs-to">가족 전용 공간</span></li>
+                        <li><span class="fs-from">공유한 링크를 못 찾는다</span><span class="fs-to">스크랩 보드</span></li>
+                        <li><span class="fs-from">장 볼 때 기억이 안 난다</span><span class="fs-to">공동 체크리스트</span></li>
+                        <li><span class="fs-from">서로 표현이 서툴다</span><span class="fs-to">가족 질문</span></li>
+                    </ul>
+                    <p class="fs-meta-line"><span>기획, UX/UI 디자인, 개발</span><span>Codex, Next.js, Supabase</span></p>
                 </div>
             </div>
 
@@ -245,41 +237,65 @@
                     <div class="mobile-step">
                         <span class="step-num">01</span>
                         <h3 style="word-break: keep-all;">Family Space 온보딩</h3>
-                        <p style="word-break: keep-all;">귀여운 동물 캐릭터를 기반으로 가족의 성향을 진단하며 부드럽게 몰입할 수 있는 스플래시 및 온보딩 경험을 제공합니다.</p>
+                        <p style="word-break: keep-all;">동물 캐릭터로 알아보는 우리 가족 성향</p>
                     </div>
                     <div class="mobile-step">
                         <img class="step-shot" src="./images/opt/familyspace__preview1.webp" width="800" height="1545" alt="가족 메인 홈 화면" loading="lazy" decoding="async">
                         <span class="step-num">02</span>
                         <h3 style="word-break: keep-all;">우리 가족 메인 홈</h3>
-                        <p style="word-break: keep-all;">캘린더와 주요 알림, 그리고 최신 질문들이 한 곳에 모여있는 깔끔한 대시보드로 첫 접속 시의 피로도를 낮췄습니다.</p>
+                        <p style="word-break: keep-all;">오늘의 질문과 일정, 할 일을 한 화면에</p>
                     </div>
                     <div class="mobile-step">
                         <img class="step-shot" src="./images/opt/familyspace__preview3.webp" width="800" height="1545" alt="가족 질문 화면" loading="lazy" decoding="async">
                         <span class="step-num">03</span>
                         <h3 style="word-break: keep-all;">매일 갱신되는 릴레이 질문</h3>
-                        <p style="word-break: keep-all;">주기적으로 바뀌는 시스템 질문을 통해 가족 간의 속마음을 자연스럽게 이끌어내고 소통을 돕습니다.</p>
+                        <p style="word-break: keep-all;">질문에 답하며 나누는 속마음</p>
                     </div>
                     <div class="mobile-step">
                         <img class="step-shot" src="./images/opt/familyspace__preview2.webp" width="800" height="1545" alt="가족 체크리스트 화면" loading="lazy" decoding="async">
                         <span class="step-num">04</span>
                         <h3 style="word-break: keep-all;">실시간 공동 체크리스트</h3>
-                        <p style="word-break: keep-all;">가족 행사나 쇼핑 리스트 등 공동의 목표를 체크리스트로 생성하고 구성원들과 실시간으로 상태를 동기화합니다.</p>
+                        <p style="word-break: keep-all;">떨어진 물건은 적어두고, 장 볼 때 바로 확인</p>
                     </div>
                     <div class="mobile-step">
                         <img class="step-shot" src="./images/opt/familyspace__preview4.webp" width="800" height="1545" alt="가족 스크랩 화면" loading="lazy" decoding="async">
                         <span class="step-num">05</span>
                         <h3 style="word-break: keep-all;">우리 가족만의 스크랩북</h3>
-                        <p style="word-break: keep-all;">함께 보낸 소중한 시간과 사진들을 아카이빙하고, 모바일에 최적화된 인터페이스로 언제든지 꺼내볼 수 있습니다.</p>
+                        <p style="word-break: keep-all;">사진, 링크, 메모를 모아두고 다시 찾기</p>
                     </div>
                     <div class="mobile-step">
                         <img class="step-shot" src="./images/opt/familyspace__preview5.webp" width="800" height="1545" alt="마이페이지 화면" loading="lazy" decoding="async">
                         <span class="step-num">06</span>
                         <h3 style="word-break: keep-all;">프로필 및 가족 관리</h3>
-                        <p style="word-break: keep-all;">간편하게 새로운 가족 구성원을 초대하거나, 내 프로필 캐릭터와 상태 메시지를 변경할 수 있습니다.</p>
+                        <p style="word-break: keep-all;">초대 코드로 가족을 초대하고 프로필 꾸미기</p>
                     </div>
                 </div>
             </div>
             
+            <!-- Family Space: iteration -->
+            <div class="container fs-case fs-iterate">
+                <div class="fs-compare">
+                    <figure>
+                        <figcaption>Before</figcaption>
+                        <div class="fs-phone"><img src="./images/opt/familyspace__home_before.webp" width="430" height="860" alt="처음 홈 화면: 질문, 일정, 장보기만 보임" loading="lazy" decoding="async"></div>
+                    </figure>
+                    <figure>
+                        <figcaption>After</figcaption>
+                        <div class="fs-phone"><img src="./images/opt/familyspace__home_after.webp" width="720" height="1624" alt="바뀐 홈 화면: 최근 스크랩이 추가됨" loading="lazy" decoding="async"><i class="fs-mark" aria-hidden="true"></i></div>
+                    </figure>
+                    <div class="fs-compare-text">
+                        <h3 class="fs-heading">가족이 써보고, 다시 고쳤습니다.</h3>
+                        <ul class="fs-pairs fs-pairs-rows">
+                            <li><span class="fs-from">스크랩 보기가 불편하다</span><span class="fs-to">홈에 최근 스크랩</span></li>
+                            <li><span class="fs-from">느리고 버벅인다</span><span class="fs-to">로딩 최적화</span></li>
+                            <li><span class="fs-from">알림이 안 온다</span><span class="fs-to">푸시 알림</span></li>
+                            <li><span class="fs-from">아이콘이 헷갈린다</span><span class="fs-to">아이콘 교체</span></li>
+                        </ul>
+                        <p class="fs-quote">“장 볼 때 너무 편해.”</p>
+                    </div>
+                </div>
+            </div>
+
             <!-- Mobile Section Outro (CTA) -->
             <div class="container mobile-section-outro text-center">
                 <a href="https://app-familyspace.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-play-demo">

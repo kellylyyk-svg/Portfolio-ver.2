@@ -4371,3 +4371,46 @@ body, a, button {
     .middle-col .master-title { margin-bottom: 0.8vh !important; }
     .middle-col .master-intro { margin-bottom: 2vh !important; }
 }
+
+/* Family Space case study */
+.fs-case { max-width: 1180px; margin: 3.5rem auto 0; word-break: keep-all; }
+.fs-case.fs-iterate { max-width: calc(1180px + 10vw); margin: 3rem auto 0; padding-left: 5vw; padding-right: 5vw; }
+.fs-heading { font-family: 'Aritaburi', serif; font-size: clamp(1.6rem, 2.5vw, 2.4rem); font-weight: 400; line-height: 1.4; letter-spacing: -0.02em; color: var(--accent-color); }
+.fs-case > .fs-heading { text-align: center; margin-bottom: 2.2rem; }
+.fs-pairs { list-style: none; padding: 0; margin: 0; }
+.fs-from { color: #666; }
+.fs-to { font-weight: 700; color: var(--accent-color); }
+.fs-pairs-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.fs-pairs-cards li { display: flex; flex-direction: column; align-items: center; padding: 1.8rem 1rem; background: rgba(255, 255, 255, 0.72); border-radius: 18px; text-align: center; }
+.fs-pairs-cards .fs-from { font-size: 1rem; }
+.fs-pairs-cards .fs-from::after { content: '↓'; display: block; margin: 0.6rem 0; color: #8f80d6; }
+.fs-pairs-cards .fs-to { font-size: 1.3rem; }
+.fs-meta-line { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 2rem; margin-top: 1.8rem; font-size: 0.98rem; color: #555; }
+.fs-compare { display: grid; grid-template-columns: 260px 260px 1fr; gap: 2.2rem; align-items: start; }
+.fs-compare figure { margin: 0; }
+.fs-compare figcaption { margin-bottom: 0.8rem; text-align: center; font-weight: 700; color: var(--accent-color); }
+.fs-phone { position: relative; border: 7px solid #111; border-radius: 30px; overflow: hidden; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18); }
+.fs-phone img { display: block; width: 100%; height: auto; }
+.fs-mark { position: absolute; left: 2.5%; right: 2.5%; top: 70.5%; height: 18.5%; border: 3px solid #5b45b8; border-radius: 16px; }
+.fs-compare-text { align-self: center; padding-left: 1.5rem; }
+.fs-pairs-rows { margin-top: 1.6rem; }
+.fs-pairs-rows li { display: grid; grid-template-columns: 1fr 1fr; align-items: center; padding: 1.1rem 0; border-bottom: 1px solid rgba(20, 51, 116, 0.16); font-size: 1.1rem; }
+.fs-pairs-rows .fs-to::before { content: '→'; margin-right: 0.8rem; font-weight: 400; color: #8f80d6; }
+.fs-quote { margin-top: 1.8rem; font-family: 'Aritaburi', serif; font-size: 1.35rem; color: #5b45b8; }
+@media (max-width: 1100px) {
+    .fs-pairs-cards { grid-template-columns: repeat(2, 1fr); }
+    .fs-compare { grid-template-columns: repeat(2, minmax(0, 260px)); justify-content: center; }
+    .fs-compare-text { grid-column: 1 / -1; padding-left: 0; width: 100%; }
+}
+@media (max-width: 768px) {
+    .fs-heading { font-size: 1.5rem; }
+    .fs-pairs-cards { gap: 0.7rem; }
+    .fs-pairs-cards li { padding: 1.3rem 0.6rem; }
+    .fs-pairs-cards .fs-from { font-size: 0.92rem; }
+    .fs-pairs-cards .fs-to { font-size: 1.1rem; margin-top: auto; }
+    .fs-compare { gap: 1.8rem 1rem; }
+    .fs-compare-text { text-align: center; }
+    .fs-phone { border-width: 4px; border-radius: 18px; }
+    .fs-mark { border-width: 2px; border-radius: 10px; }
+    .fs-pairs-rows li { font-size: 0.98rem; text-align: left; }
+}
