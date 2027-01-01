@@ -4421,3 +4421,17 @@ body, a, button {
 .archive-info .badge { margin: 0 0 0 0.4rem; padding: 0.2rem 0.6rem; font-size: 0.78rem; }
 @media (min-width: 1101px) { .archive-grid.archive-grid-4 { grid-template-columns: repeat(4, 1fr); gap: 1.8rem; } }
 @media (min-width: 769px) and (max-width: 1100px) { .archive-grid.archive-grid-4 { grid-template-columns: repeat(2, 1fr); } }
+
+/* Popups shown in their own proportions */
+.popup-item.popup-portrait { aspect-ratio: 1122 / 1402; }
+.popup-item.popup-square { aspect-ratio: 1 / 1; }
+.popup-item.popup-wide { aspect-ratio: 652 / 488; height: clamp(360px, 50vh, 488px); align-self: center; }
+@media (max-width: 768px) {
+    .popup-item.popup-portrait, .popup-item.popup-square { width: auto !important; }
+    .popup-item.popup-wide { width: 300px !important; height: auto !important; }
+}
+.int-detail-item .detail-info h4, .int-detail-item .detail-info p { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; word-break: keep-all; }
+@media (min-width: 1025px) {
+    .int-detail-item .detail-info h4 { font-size: 1.15rem !important; line-height: 1.45 !important; min-height: 2.9em; }
+    .int-detail-item .detail-info p { font-size: 0.92rem !important; line-height: 1.55 !important; }
+}
