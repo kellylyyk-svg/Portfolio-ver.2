@@ -4414,3 +4414,10 @@ body, a, button {
     .fs-mark { border-width: 2px; border-radius: 10px; }
     .fs-pairs-rows li { font-size: 0.98rem; text-align: left; }
 }
+
+/* Curated website work */
+.badge.real { background: #143374; color: #fff; }
+.badge.concept { background: #ECE8FA; color: #4b3a9e; }
+.archive-info .badge { margin: 0 0 0 0.4rem; padding: 0.2rem 0.6rem; font-size: 0.78rem; }
+@media (min-width: 1101px) { .archive-grid.archive-grid-4 { grid-template-columns: repeat(4, 1fr); gap: 1.8rem; } }
+@media (min-width: 769px) and (max-width: 1100px) { .archive-grid.archive-grid-4 { grid-template-columns: repeat(2, 1fr); } }
