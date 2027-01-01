@@ -4435,3 +4435,7 @@ body, a, button {
     .int-detail-item .detail-info h4 { font-size: 1.15rem !important; line-height: 1.45 !important; min-height: 2.9em; }
     .int-detail-item .detail-info p { font-size: 0.92rem !important; line-height: 1.55 !important; }
 }
+.popup-fig { position: relative; flex-shrink: 0; }
+.popup-note { position: absolute; top: calc(100% + 0.7rem); left: 0.2rem; margin: 0; font-size: 0.9rem; color: rgba(255, 255, 255, 0.85); white-space: nowrap; }
+.int-popup-right { padding-bottom: 2.6rem; margin-bottom: -2.6rem; }
+.popup-track { padding-bottom: 2.6rem !important; }
