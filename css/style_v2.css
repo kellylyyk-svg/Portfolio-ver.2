@@ -4354,3 +4354,20 @@ body, a, button {
     .device-frame .screen-img { opacity: 0 !important; }
     .device-frame .screen-img:first-child { opacity: 1 !important; }
 }
+
+/* Intro lead */
+.master-lead {
+    font-size: clamp(1.05rem, 1.9vh, 1.3rem);
+    font-weight: 700;
+    line-height: 1.5;
+    color: var(--accent-color);
+    margin-bottom: 1vh;
+    word-break: keep-all;
+}
+.master-intro { word-break: keep-all; }
+.master-lead { text-wrap: balance; }
+@media (min-width: 769px) and (max-height: 800px) {
+    .master-contact { margin-bottom: 2vh !important; gap: 0.4vh !important; }
+    .middle-col .master-title { margin-bottom: 0.8vh !important; }
+    .middle-col .master-intro { margin-bottom: 2vh !important; }
+}
