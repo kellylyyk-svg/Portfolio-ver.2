@@ -4336,3 +4336,21 @@ body, a, button {
 
 
 
+
+
+/* Family Space: show each step's own screen on mobile */
+.step-shot { display: none; }
+@media (max-width: 768px) {
+    .step-shot {
+        display: block;
+        width: 224px;
+        max-width: 75vw;
+        height: auto;
+        margin: 0 auto 1.8rem;
+        border: 8px solid #111;
+        border-radius: 28px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    }
+    .device-frame .screen-img { opacity: 0 !important; }
+    .device-frame .screen-img:first-child { opacity: 1 !important; }
+}
