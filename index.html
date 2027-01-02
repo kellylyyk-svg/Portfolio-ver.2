@@ -18,7 +18,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Great+Vibes&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style_v2.css?v=20270101i">
+    <link rel="stylesheet" href="css/style_v2.css?v=20270101l">
     <!-- GSAP for Animations -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
@@ -401,70 +401,45 @@
                     <img src="./images/opt/family-space-icon.webp" alt="Family Space Icon" style="width: 100px; height: 100px; border-radius: 20px; margin: 0 auto 1.5rem auto; display: block; object-fit: cover;">
                     <span class="project-number">Personal Project</span>
                     <h2 class="dynamic-title" style="font-size: clamp(3rem, 5vw, 6rem); line-height:1.2; margin-bottom: 1.5rem; word-break: keep-all;">Family Space<br><span style="font-size: clamp(2rem, 3.5vw, 3.5rem); color: var(--accent-color);">Mobile App</span></h2>
-                    <p style="font-size: clamp(1rem, 1.2vw, 1.4rem); color: var(--text-secondary); max-width: 500px; margin: 0 auto; line-height: 1.6; word-break: keep-all;">가족 간의 소통을 돕고 일상을 공유하는 실시간 동기화 모바일 웹앱</p>
+                    <p style="font-size: clamp(1rem, 1.2vw, 1.4rem); color: var(--text-secondary); max-width: 500px; margin: 0 auto; line-height: 1.6; word-break: keep-all;">단톡방 대신 가족끼리 쓰려고 만든 모바일 웹앱입니다.</p>
+                    <p class="fs-meta-line"><span>기획, UX/UI 디자인, 개발</span><span>Codex, Next.js, Supabase</span></p>
                 </div>
                 <div class="fs-case">
-                    <h3 class="fs-heading">가족 단톡방의 불편에서 시작했습니다.</h3>
-                    <ul class="fs-pairs fs-pairs-cards">
-                        <li><span class="fs-from">알림이 계속 울린다</span><span class="fs-to">가족 전용 공간</span></li>
-                        <li><span class="fs-from">공유한 링크를 못 찾는다</span><span class="fs-to">스크랩 보드</span></li>
-                        <li><span class="fs-from">장 볼 때 기억이 안 난다</span><span class="fs-to">공동 체크리스트</span></li>
-                        <li><span class="fs-from">서로 표현이 서툴다</span><span class="fs-to">가족 질문</span></li>
-                    </ul>
-                    <p class="fs-meta-line"><span>기획, UX/UI 디자인, 개발</span><span>Codex, Next.js, Supabase</span></p>
+                    <h3 class="fs-heading">가족 단톡방을 쓰다가 불편해서 만들었습니다.</h3>
                 </div>
             </div>
 
-            <div class="sticky-mobile-container">
-                <div class="mobile-mockup-wrapper">
-                    <div class="device-frame">
-                        <video src="./images/opt/familyspace__splash.mp4" poster="./images/opt/familyspace__splash_poster.webp" preload="none" data-lazy-play loop muted playsinline class="screen-img active" style="object-fit: contain;"></video>
-                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview1.webp" alt="Home Screen" class="screen-img">
-                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview3.webp" alt="Q&amp;A Screen" class="screen-img">
-                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview2.webp" alt="Checklist Screen" class="screen-img">
-                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview4.webp" alt="Scrapbook Screen" class="screen-img">
-                        <img loading="lazy" decoding="async" src="./images/opt/familyspace__preview5.webp" alt="My Page Screen" class="screen-img">
+            <!-- Family Space: one phone, four problems -->
+            <div class="fs-story">
+                <div class="fs-stage">
+                    <div class="fs-device">
+                        <video class="fs-shot is-on" src="./images/opt/familyspace__splash.mp4" poster="./images/opt/familyspace__splash_poster.webp" preload="none" data-lazy-play loop muted playsinline aria-label="온보딩 화면 영상"></video>
+                        <img class="fs-shot" src="./images/opt/familyspace__preview4.webp" width="800" height="1545" alt="가족 스크랩 화면" loading="lazy" decoding="async">
+                        <img class="fs-shot" src="./images/opt/familyspace__preview2.webp" width="800" height="1545" alt="가족 체크리스트 화면" loading="lazy" decoding="async">
+                        <img class="fs-shot" src="./images/opt/familyspace__preview3.webp" width="800" height="1545" alt="가족 질문 화면" loading="lazy" decoding="async">
                     </div>
-                </div>
-                <div class="mobile-text-wrapper">
-                    <div class="mobile-step">
-                        <span class="step-num">01</span>
-                        <h3 style="word-break: keep-all;">Family Space 온보딩</h3>
-                        <p style="word-break: keep-all;">동물 캐릭터로 알아보는 우리 가족 성향</p>
-                    </div>
-                    <div class="mobile-step">
-                        <img class="step-shot" src="./images/opt/familyspace__preview1.webp" width="800" height="1545" alt="가족 메인 홈 화면" loading="lazy" decoding="async">
-                        <span class="step-num">02</span>
-                        <h3 style="word-break: keep-all;">우리 가족 메인 홈</h3>
-                        <p style="word-break: keep-all;">오늘의 질문과 일정, 할 일을 한 화면에</p>
-                    </div>
-                    <div class="mobile-step">
-                        <img class="step-shot" src="./images/opt/familyspace__preview3.webp" width="800" height="1545" alt="가족 질문 화면" loading="lazy" decoding="async">
-                        <span class="step-num">03</span>
-                        <h3 style="word-break: keep-all;">매일 갱신되는 릴레이 질문</h3>
-                        <p style="word-break: keep-all;">질문에 답하며 나누는 속마음</p>
-                    </div>
-                    <div class="mobile-step">
-                        <img class="step-shot" src="./images/opt/familyspace__preview2.webp" width="800" height="1545" alt="가족 체크리스트 화면" loading="lazy" decoding="async">
-                        <span class="step-num">04</span>
-                        <h3 style="word-break: keep-all;">실시간 공동 체크리스트</h3>
-                        <p style="word-break: keep-all;">떨어진 물건은 적어두고, 장 볼 때 바로 확인</p>
-                    </div>
-                    <div class="mobile-step">
-                        <img class="step-shot" src="./images/opt/familyspace__preview4.webp" width="800" height="1545" alt="가족 스크랩 화면" loading="lazy" decoding="async">
-                        <span class="step-num">05</span>
-                        <h3 style="word-break: keep-all;">우리 가족만의 스크랩북</h3>
-                        <p style="word-break: keep-all;">사진, 링크, 메모를 모아두고 다시 찾기</p>
-                    </div>
-                    <div class="mobile-step">
-                        <img class="step-shot" src="./images/opt/familyspace__preview5.webp" width="800" height="1545" alt="마이페이지 화면" loading="lazy" decoding="async">
-                        <span class="step-num">06</span>
-                        <h3 style="word-break: keep-all;">프로필 및 가족 관리</h3>
-                        <p style="word-break: keep-all;">초대 코드로 가족을 초대하고 프로필 꾸미기</p>
-                    </div>
+                    <ol class="fs-list">
+                        <li class="fs-item is-on">
+                            <button type="button" class="fs-problem">우리 가족만의 공간</button>
+                            <div class="fs-answer"><div><p>단톡방은 알림이 너무 자주 울려서, 가족끼리만 쓰는 공간을 따로 만들었습니다.</p></div></div>
+                        </li>
+                        <li class="fs-item">
+                            <button type="button" class="fs-problem">스크랩북</button>
+                            <div class="fs-answer"><div><p>단톡방에 올린 링크는 나중에 찾기가 어려워서, 사진이랑 링크를 따로 모아두게 했습니다.</p></div></div>
+                        </li>
+                        <li class="fs-item">
+                            <button type="button" class="fs-problem">같이 쓰는 체크리스트</button>
+                            <div class="fs-answer"><div><p>막상 장 보러 가면 뭐가 떨어졌는지 기억이 안 나서, 생각날 때 누구나 적어둘 수 있게 했습니다.</p></div></div>
+                        </li>
+                        <li class="fs-item">
+                            <button type="button" class="fs-problem">가족 질문</button>
+                            <div class="fs-answer"><div><p>가족끼리 속마음을 꺼내기가 은근히 어색해서, 질문에 답하면서 얘기를 꺼낼 수 있게 했습니다.</p></div></div>
+                        </li>
+                    </ol>
+                    <div class="fs-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i></div>
                 </div>
             </div>
-            
+
             <!-- Family Space: iteration -->
             <div class="container fs-case fs-iterate">
                 <div class="fs-compare">
@@ -477,12 +452,12 @@
                         <div class="fs-phone"><img src="./images/opt/familyspace__home_after.webp" width="720" height="1624" alt="바뀐 홈 화면: 최근 스크랩이 추가됨" loading="lazy" decoding="async"><i class="fs-mark" aria-hidden="true"></i></div>
                     </figure>
                     <div class="fs-compare-text">
-                        <h3 class="fs-heading">가족이 써보고, 다시 고쳤습니다.</h3>
+                        <h3 class="fs-heading">가족들이 써보고 나서 고친 것들</h3>
                         <ul class="fs-pairs fs-pairs-rows">
-                            <li><span class="fs-from">스크랩 보기가 불편하다</span><span class="fs-to">홈에 최근 스크랩</span></li>
-                            <li><span class="fs-from">느리고 버벅인다</span><span class="fs-to">로딩 최적화</span></li>
-                            <li><span class="fs-from">알림이 안 온다</span><span class="fs-to">푸시 알림</span></li>
-                            <li><span class="fs-from">아이콘이 헷갈린다</span><span class="fs-to">아이콘 교체</span></li>
+                            <li><span class="fs-from">스크랩 보기가 번거롭다고 해서</span><span class="fs-to">최근 스크랩을 홈에 꺼내뒀습니다</span></li>
+                            <li><span class="fs-from">화면이 느리게 뜬다고 해서</span><span class="fs-to">더 빨리 뜨게 손봤습니다</span></li>
+                            <li><span class="fs-from">알림이 안 온다고 해서</span><span class="fs-to">푸시 알림을 넣었습니다</span></li>
+                            <li><span class="fs-from">아이콘이 헷갈린다고 해서</span><span class="fs-to">알아보기 쉬운 걸로 바꿨습니다</span></li>
                         </ul>
                         <p class="fs-quote">“장 볼 때 너무 편해.”</p>
                     </div>
@@ -732,7 +707,7 @@
     <!-- Water Drop Cursor & Dot -->
     <div class="cursor-dot"></div>
 
-    <script src="script/main_v2.js?v=3"></script>
+    <script src="script/main_v2.js?v=4"></script>
     <script>
         // 화면 근처에 왔을 때만 영상을 불러와 재생하고, 벗어나면 멈춤
         (function () {

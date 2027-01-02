@@ -194,31 +194,26 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         }
 
-        // --- 5.4 Mobile App (Sticky Sequence) ---
-        const mobileSection = document.querySelector('.section-sticky-mobile');
-        if (mobileSection) {
-            const screens = mobileSection.querySelectorAll('.screen-img');
-            const steps = mobileSection.querySelectorAll('.mobile-step');
-
-            steps.forEach((step, index) => {
-                ScrollTrigger.create({
-                    trigger: step,
-                    start: "top center",
-                    end: "bottom center",
-                    onEnter: () => updateScreen(index),
-                    onEnterBack: () => updateScreen(index)
+        // --- 5.4 Family Space Story (scroll to switch) ---
+        const fsStory = document.querySelector('.fs-story');
+        if (fsStory) {
+            const fsGroups = ['.fs-shot', '.fs-item', '.fs-dots i'].map(s => [...fsStory.querySelectorAll(s)]);
+            const fsCount = fsGroups[0].length;
+            const showFs = (index) => fsGroups.forEach(g => g.forEach((el, i) => el.classList.toggle('is-on', i === index)));
+            const fsRange = () => fsStory.offsetHeight - fsStory.querySelector('.fs-stage').offsetHeight;
+            const updateFs = () => {
+                const progress = -fsStory.getBoundingClientRect().top / fsRange();
+                showFs(Math.max(0, Math.min(fsCount - 1, Math.floor(progress * fsCount))));
+            };
+            window.addEventListener('scroll', updateFs, { passive: true });
+            window.addEventListener('resize', updateFs);
+            updateFs();
+            fsGroups[1].forEach((item, i) => {
+                item.querySelector('button').addEventListener('click', () => {
+                    const top = fsStory.getBoundingClientRect().top + window.scrollY;
+                    window.scrollTo({ top: top + fsRange() * (i + 0.5) / fsCount, behavior: 'smooth' });
                 });
             });
-
-            function updateScreen(index) {
-                screens.forEach((img, i) => {
-                    if (i === index) {
-                        img.classList.add('active');
-                    } else {
-                        img.classList.remove('active');
-                    }
-                });
-            }
         }
 
         // --- 5.5 Website (Desktop Auto-Scroll) ---
