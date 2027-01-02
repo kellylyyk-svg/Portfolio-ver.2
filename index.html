@@ -18,7 +18,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Great+Vibes&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style_v2.css?v=20270102a">
+    <link rel="stylesheet" href="css/style_v2.css?v=20270102c">
     <!-- GSAP for Animations -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
@@ -446,10 +446,12 @@
                     <figure>
                         <figcaption>Before</figcaption>
                         <div class="fs-phone"><img src="./images/opt/familyspace__home_before.webp" width="430" height="860" alt="처음 홈 화면: 질문, 일정, 장보기만 보임" loading="lazy" decoding="async"></div>
+                        <p class="fs-float fs-float-1"><span>장 보러 갔을 때 너무 편해</span></p>
                     </figure>
                     <figure>
                         <figcaption>After</figcaption>
                         <div class="fs-phone"><img src="./images/opt/familyspace__home_after.webp" width="720" height="1624" alt="바뀐 홈 화면: 최근 스크랩이 추가됨" loading="lazy" decoding="async"><i class="fs-mark" aria-hidden="true"></i></div>
+                        <p class="fs-float fs-float-2"><span>가볍게 공유하고 싶은 거<br>올려두기 좋아</span></p>
                     </figure>
                     <div class="fs-compare-text">
                         <h3 class="fs-heading">사용자 피드백 반영</h3>
@@ -459,7 +461,7 @@
                             <li><span class="fs-from">알림을 받지 못함</span><span class="fs-to">휴대폰 푸시 알림 추가</span></li>
                             <li><span class="fs-from">아이콘 의미가 모호함</span><span class="fs-to">아이콘 교체</span></li>
                         </ul>
-                        <p class="fs-quote">“장 볼 때 너무 편해.”</p>
+                        <p class="fs-float fs-float-3"><span>생각날 때 들어와서<br>댓글 달기 편해</span></p>
                     </div>
                 </div>
             </div>
@@ -707,7 +709,7 @@
     <!-- Water Drop Cursor & Dot -->
     <div class="cursor-dot"></div>
 
-    <script src="script/main_v2.js?v=4"></script>
+    <script src="script/main_v2.js?v=6"></script>
     <script>
         // 화면 근처에 왔을 때만 영상을 불러와 재생하고, 벗어나면 멈춤
         (function () {

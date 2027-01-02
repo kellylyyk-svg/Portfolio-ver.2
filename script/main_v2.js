@@ -216,6 +216,18 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         }
 
+        const fsCompare = document.querySelector('.fs-compare');
+        if (fsCompare && 'IntersectionObserver' in window) {
+            fsCompare.classList.add('fs-wait');
+            const fsFloatObserver = new IntersectionObserver((entries) => {
+                if (entries.some(e => e.isIntersecting)) {
+                    fsCompare.classList.remove('fs-wait');
+                    fsFloatObserver.disconnect();
+                }
+            }, { threshold: 0.4 });
+            fsFloatObserver.observe(fsCompare);
+        }
+
         // --- 5.5 Website (Desktop Auto-Scroll) ---
         const desktopSection = document.querySelector('.section-desktop');
         if (desktopSection) {
